@@ -1,81 +1,36 @@
-# Portfolio Website - Moch Syaiful
+# Portfolio: Moch Syaiful
 
-Portfolio website untuk Backend Developer dengan tema terminal/command line.
+Personal portfolio of Moch Syaiful Ulum Dwi Septian, Full-Stack Developer.
+Live at https://muhammadsepta10.github.io/
 
-## Teknologi
+Plain HTML, CSS and JavaScript, with no build step.
 
-- HTML5
-- CSS3
-- JavaScript (Vanilla)
-- Nginx (untuk Docker)
+## Structure
 
-## Menjalankan dengan Docker Compose
+```
+index.html        Home: hero, featured projects, skills, about, experience, services, contact
+projects.html     All projects with filters
+css/style.css     Styles (dark-blue theme)
+js/data.js        All content: projects, experience, skills  ← edit this to update the site
+js/main.js        Rendering and interactions (filters, modal, nav, CV menu, contact form)
+assets/img/       Profile photo, favicon, Open Graph image
+assets/projects/  Project thumbnails
+assets/cv/        CV in English and Bahasa Indonesia
+docs/             Design decisions
+```
 
-### Prerequisites
-- Docker
-- Docker Compose
+## Run locally
 
-### Cara Menjalankan
-
-1. Build dan jalankan container:
 ```bash
-docker-compose up -d
+python3 -m http.server 8000
 ```
 
-2. Akses website di browser:
-```
-http://localhost:8080
-```
+Then open http://localhost:8000.
 
-3. Untuk melihat logs:
-```bash
-docker-compose logs -f
-```
+## Run with Docker
 
-4. Untuk menghentikan:
-```bash
-docker-compose down
-```
-
-### Perintah Lainnya
-
-- Rebuild container setelah perubahan:
 ```bash
 docker-compose up -d --build
 ```
 
-- Stop container:
-```bash
-docker-compose stop
-```
-
-- Start container yang sudah ada:
-```bash
-docker-compose start
-```
-
-## Menjalankan tanpa Docker
-
-Buka file `index.html` langsung di browser atau gunakan web server sederhana:
-
-```bash
-# Python 3
-python3 -m http.server 8000
-
-# Node.js (dengan http-server)
-npx http-server -p 8000
-```
-
-## Struktur Project
-
-```
-portofolio/
-├── index.html          # Halaman utama
-├── style.css          # Stylesheet
-├── script.js          # JavaScript
-├── assets/            # Assets (images, icons)
-├── Dockerfile         # Docker image configuration
-├── docker-compose.yml # Docker Compose configuration
-└── README.md          # Dokumentasi
-```
-
+Then open http://localhost:8080.

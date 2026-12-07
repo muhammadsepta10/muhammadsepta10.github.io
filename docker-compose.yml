@@ -12,8 +12,9 @@ services:
     volumes:
       # Optional: Mount for development (uncomment if needed)
       # - ./index.html:/usr/share/nginx/html/index.html
-      # - ./style.css:/usr/share/nginx/html/style.css
-      # - ./script.js:/usr/share/nginx/html/script.js
+      # - ./projects.html:/usr/share/nginx/html/projects.html
+      # - ./css:/usr/share/nginx/html/css
+      # - ./js:/usr/share/nginx/html/js
       # - ./assets:/usr/share/nginx/html/assets
     networks:
       - portfolio-network

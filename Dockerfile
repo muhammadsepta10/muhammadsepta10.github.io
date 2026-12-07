@@ -1,15 +1,11 @@
-# Use official nginx image as base
+# Static portfolio served by nginx
 FROM nginx:alpine
 
-# Copy static files to nginx html directory
-COPY index.html /usr/share/nginx/html/
-COPY style.css /usr/share/nginx/html/
-COPY script.js /usr/share/nginx/html/
+COPY index.html projects.html /usr/share/nginx/html/
+COPY css /usr/share/nginx/html/css
+COPY js /usr/share/nginx/html/js
 COPY assets /usr/share/nginx/html/assets
 
-# Expose port 80
 EXPOSE 80
 
-# Start nginx
 CMD ["nginx", "-g", "daemon off;"]
-
