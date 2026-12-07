@@ -1,0 +1,4 @@
+.DS_Store
+.minio.sys/
+node_modules/
+*.log
